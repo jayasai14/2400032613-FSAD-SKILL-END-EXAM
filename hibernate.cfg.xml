@@ -1,0 +1,20 @@
+<hibernate-configuration>
+<session-factory>
+<!--  JDBC Driver  -->
+<property name="hibernate.connection.driver_class"> com.mysql.cj.jdbc.Driver </property>
+<!--  DB URL  -->
+<property name="hibernate.connection.url"> jdbc:mysql://localhost:3306/sec2 </property>
+<!--  DB Username  -->
+<property name="hibernate.connection.username"> root </property>
+<!--  DB Password  -->
+<property name="hibernate.connection.password"> Jayasai14/06/2007 </property>
+<!--  Dialect  -->
+<property name="hibernate.dialect"> org.hibernate.dialect.MySQL8Dialect </property>
+<!--  Auto table creation  -->
+<property name="hibernate.hbm2ddl.auto"> update </property>
+<!--  Show SQL in console  -->
+<property name="hibernate.show_sql"> true </property>
+<!--  If using annotations  -->
+ <mapping class="com.klu.fsad.exam.Hospital"/>
+</session-factory>
+</hibernate-configuration>
